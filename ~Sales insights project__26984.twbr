@@ -1,0 +1,2182 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0514.2217                               -->
+<workbook original-version='18.1' source-build='2025.2.0 (20252.25.0514.2217)' source-platform='win' version='18.1' xml:base='https://public.tableau.com' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <repository-location derived-from='https://public.tableau.com/workbooks/Salesinsightsproject?rev=1.1' id='Salesinsightsproject_17598493216550' path='/workbooks' revision='1.0' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Transactions.csv+ (Multiple Connections)' inline='true' name='federated.16gxfvq1310yia18ruhqo08te08e' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Customers' name='textscan.0ntxtyx02ivwdv165pd0q105i9sb'>
+            <connection class='textscan' directory='C:/Users/SMK/Desktop' workgroup-auth-mode='as-is' />
+          </named-connection>
+          <named-connection caption='Date' name='textscan.1mhsgpp0ihjqpw15vhqsq0ix3wx5'>
+            <connection class='textscan' directory='C:/Users/SMK/Desktop' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation type='collection'>
+          <relation connection='textscan.1mhsgpp0ihjqpw15vhqsq0ix3wx5' name='Transactions.csv' table='[Transactions#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+              <column datatype='string' name='product_code' ordinal='0' />
+              <column datatype='string' name='customer_code' ordinal='1' />
+              <column datatype='string' name='market_code' ordinal='2' />
+              <column datatype='date' name='order_date' ordinal='3' />
+              <column datatype='integer' name='sales_qty' ordinal='4' />
+              <column datatype='integer' name='sales_amount' ordinal='5' />
+              <column datatype='string' name='currency' ordinal='6' />
+            </columns>
+          </relation>
+          <relation connection='textscan.1mhsgpp0ihjqpw15vhqsq0ix3wx5' name='Customers.csv' table='[Customers#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+              <column datatype='string' name='customer_code' ordinal='0' />
+              <column datatype='string' name='custmer_name' ordinal='1' />
+              <column datatype='string' name='customer_type' ordinal='2' />
+            </columns>
+          </relation>
+          <relation connection='textscan.1mhsgpp0ihjqpw15vhqsq0ix3wx5' name='Date.csv' table='[Date#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+              <column datatype='date' name='date' ordinal='0' />
+              <column datatype='date' name='cy_date' ordinal='1' />
+              <column datatype='integer' name='year' ordinal='2' />
+              <column datatype='string' name='month_name' ordinal='3' />
+              <column datatype='string' name='date_yy_mmm' ordinal='4' />
+            </columns>
+          </relation>
+          <relation connection='textscan.1mhsgpp0ihjqpw15vhqsq0ix3wx5' name='Product.csv' table='[Product#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+              <column datatype='string' name='product_code' ordinal='0' />
+              <column datatype='string' name='product_type' ordinal='1' />
+            </columns>
+          </relation>
+          <relation connection='textscan.1mhsgpp0ihjqpw15vhqsq0ix3wx5' name='market.csv' table='[market#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+              <column datatype='string' name='markets_code' ordinal='0' />
+              <column datatype='string' name='markets_name' ordinal='1' />
+              <column datatype='string' name='zone' ordinal='2' />
+            </columns>
+          </relation>
+        </relation>
+        <cols>
+          <map key='[currency]' value='[Transactions.csv].[currency]' />
+          <map key='[custmer_name]' value='[Customers.csv].[custmer_name]' />
+          <map key='[customer_code (Customers.csv)]' value='[Customers.csv].[customer_code]' />
+          <map key='[customer_code]' value='[Transactions.csv].[customer_code]' />
+          <map key='[customer_type]' value='[Customers.csv].[customer_type]' />
+          <map key='[cy_date]' value='[Date.csv].[cy_date]' />
+          <map key='[date]' value='[Date.csv].[date]' />
+          <map key='[date_yy_mmm]' value='[Date.csv].[date_yy_mmm]' />
+          <map key='[market_code]' value='[Transactions.csv].[market_code]' />
+          <map key='[markets_code]' value='[market.csv].[markets_code]' />
+          <map key='[markets_name]' value='[market.csv].[markets_name]' />
+          <map key='[month_name]' value='[Date.csv].[month_name]' />
+          <map key='[order_date]' value='[Transactions.csv].[order_date]' />
+          <map key='[product_code (Product.csv)]' value='[Product.csv].[product_code]' />
+          <map key='[product_code]' value='[Transactions.csv].[product_code]' />
+          <map key='[product_type]' value='[Product.csv].[product_type]' />
+          <map key='[sales_amount]' value='[Transactions.csv].[sales_amount]' />
+          <map key='[sales_qty]' value='[Transactions.csv].[sales_qty]' />
+          <map key='[year]' value='[Date.csv].[year]' />
+          <map key='[zone]' value='[market.csv].[zone]' />
+        </cols>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Transactions.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Customers.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Date.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Product.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[market.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>product_code</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[product_code]</local-name>
+            <parent-name>[Transactions.csv]</parent-name>
+            <remote-alias>product_code</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customer_code</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[customer_code]</local-name>
+            <parent-name>[Transactions.csv]</parent-name>
+            <remote-alias>customer_code</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>market_code</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[market_code]</local-name>
+            <parent-name>[Transactions.csv]</parent-name>
+            <remote-alias>market_code</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>order_date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[order_date]</local-name>
+            <parent-name>[Transactions.csv]</parent-name>
+            <remote-alias>order_date</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sales_qty</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[sales_qty]</local-name>
+            <parent-name>[Transactions.csv]</parent-name>
+            <remote-alias>sales_qty</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sales_amount</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[sales_amount]</local-name>
+            <parent-name>[Transactions.csv]</parent-name>
+            <remote-alias>sales_amount</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>currency</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[currency]</local-name>
+            <parent-name>[Transactions.csv]</parent-name>
+            <remote-alias>currency</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customer_code</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[customer_code (Customers.csv)]</local-name>
+            <parent-name>[Customers.csv]</parent-name>
+            <remote-alias>customer_code</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Customers.csv_90ED1DC1CE3D4C6FA7EDD3D67A8A1B7F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>custmer_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[custmer_name]</local-name>
+            <parent-name>[Customers.csv]</parent-name>
+            <remote-alias>custmer_name</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Customers.csv_90ED1DC1CE3D4C6FA7EDD3D67A8A1B7F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customer_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[customer_type]</local-name>
+            <parent-name>[Customers.csv]</parent-name>
+            <remote-alias>customer_type</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Customers.csv_90ED1DC1CE3D4C6FA7EDD3D67A8A1B7F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[date]</local-name>
+            <parent-name>[Date.csv]</parent-name>
+            <remote-alias>date</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>cy_date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[cy_date]</local-name>
+            <parent-name>[Date.csv]</parent-name>
+            <remote-alias>cy_date</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[year]</local-name>
+            <parent-name>[Date.csv]</parent-name>
+            <remote-alias>year</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>month_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[month_name]</local-name>
+            <parent-name>[Date.csv]</parent-name>
+            <remote-alias>month_name</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date_yy_mmm</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[date_yy_mmm]</local-name>
+            <parent-name>[Date.csv]</parent-name>
+            <remote-alias>date_yy_mmm</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>product_code</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[product_code (Product.csv)]</local-name>
+            <parent-name>[Product.csv]</parent-name>
+            <remote-alias>product_code</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Product.csv_9BC3B9D2C96747788003CCEC910BB349]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>product_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[product_type]</local-name>
+            <parent-name>[Product.csv]</parent-name>
+            <remote-alias>product_type</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Product.csv_9BC3B9D2C96747788003CCEC910BB349]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>markets_code</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[markets_code]</local-name>
+            <parent-name>[market.csv]</parent-name>
+            <remote-alias>markets_code</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[market.csv_70B2251C01A94CB5B72A2E588573389E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>markets_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[markets_name]</local-name>
+            <parent-name>[market.csv]</parent-name>
+            <remote-alias>markets_name</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[market.csv_70B2251C01A94CB5B72A2E588573389E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>zone</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[zone]</local-name>
+            <parent-name>[market.csv]</parent-name>
+            <remote-alias>zone</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[market.csv_70B2251C01A94CB5B72A2E588573389E]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Total amount' datatype='integer' name='[Calculation_563794416238739457]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF [currency]=&apos;USD&apos;THEN [sales_amount]*74 ELSE [sales_amount] END' />
+      </column>
+      <column caption='Calculation1' datatype='integer' datatype-customized='true' name='[Calculation_563794416266686469]' role='measure' type='ordinal'>
+        <calculation class='tableau' formula='' />
+      </column>
+      <column caption='Customers.csv' datatype='table' name='[__tableau_internal_object_id__].[Customers.csv_90ED1DC1CE3D4C6FA7EDD3D67A8A1B7F]' role='measure' type='quantitative' />
+      <column caption='Date.csv' datatype='table' name='[__tableau_internal_object_id__].[Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8]' role='measure' type='quantitative' />
+      <column caption='Product.csv' datatype='table' name='[__tableau_internal_object_id__].[Product.csv_9BC3B9D2C96747788003CCEC910BB349]' role='measure' type='quantitative' />
+      <column caption='Transactions.csv' datatype='table' name='[__tableau_internal_object_id__].[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61]' role='measure' type='quantitative' />
+      <column caption='market.csv' datatype='table' name='[__tableau_internal_object_id__].[market.csv_70B2251C01A94CB5B72A2E588573389E]' role='measure' type='quantitative' />
+      <column caption='Currency' datatype='string' name='[currency]' role='dimension' type='nominal' />
+      <column caption='Custmer Name' datatype='string' name='[custmer_name]' role='dimension' type='nominal' />
+      <column caption='customer code (Customers.csv)' datatype='string' name='[customer_code (Customers.csv)]' role='dimension' type='nominal' />
+      <column caption='Customer Code' datatype='string' name='[customer_code]' role='dimension' type='nominal' />
+      <column caption='Customer Type' datatype='string' name='[customer_type]' role='dimension' type='nominal' />
+      <column caption='Cy Date' datatype='date' name='[cy_date]' role='dimension' type='ordinal' />
+      <column caption='Date' datatype='date' name='[date]' role='dimension' type='ordinal' />
+      <column caption='Date Yy Mmm' datatype='string' name='[date_yy_mmm]' role='dimension' type='nominal' />
+      <column caption='Market Code' datatype='string' name='[market_code]' role='dimension' type='nominal' />
+      <column caption='Markets Code' datatype='string' name='[markets_code]' role='dimension' type='nominal' />
+      <column caption='Markets Name' datatype='string' name='[markets_name]' role='dimension' type='nominal' />
+      <column caption='Month Name' datatype='string' name='[month_name]' role='dimension' type='nominal' />
+      <column caption='Order Date' datatype='date' name='[order_date]' role='dimension' type='ordinal' />
+      <column caption='product code (Product.csv)' datatype='string' name='[product_code (Product.csv)]' role='dimension' type='nominal' />
+      <column caption='Product Code' datatype='string' name='[product_code]' role='dimension' type='nominal' />
+      <column caption='Product Type' datatype='string' name='[product_type]' role='dimension' type='nominal' />
+      <column caption='Sales Amount' datatype='integer' name='[sales_amount]' role='measure' type='quantitative' />
+      <column caption='Sales Qty' datatype='integer' name='[sales_qty]' role='measure' type='quantitative' />
+      <column caption='Year' datatype='integer' name='[year]' role='dimension' type='quantitative' />
+      <column caption='Zone' datatype='string' name='[zone]' role='dimension' type='nominal' />
+      <column-instance column='[cy_date]' derivation='Month' name='[mn:cy_date:ok]' pivot='key' type='ordinal' />
+      <column-instance column='[cy_date]' derivation='Year' name='[yr:cy_date:ok]' pivot='key' type='ordinal' />
+      <group caption='Action (MONTH(Cy Date))' hidden='true' name='[Action (MONTH(Cy Date))]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[mn:cy_date:ok]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (Markets Name)' hidden='true' name='[Action (Markets Name)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[markets_name]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (YEAR(Cy Date))' hidden='true' name='[Action (YEAR(Cy Date))]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[yr:cy_date:ok]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (YEAR(Cy Date),MONTH(Cy Date))' hidden='true' name='[Action (YEAR(Cy Date),MONTH(Cy Date))]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[yr:cy_date:ok]' />
+          <groupfilter function='level-members' level='[mn:cy_date:ok]' />
+        </groupfilter>
+      </group>
+      <group caption='Action (product code (Product.csv))' hidden='true' name='[Action (product code (Product.csv))]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[product_code (Product.csv)]' />
+        </groupfilter>
+      </group>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/TableauTemp/#TableauTemp_1gd05h604zxbxw1gccbh91tfqszi.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='' username=''>
+          <relation type='collection'>
+            <relation name='Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61' table='[Extract].[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61]' type='table' />
+            <relation name='Customers.csv_90ED1DC1CE3D4C6FA7EDD3D67A8A1B7F' table='[Extract].[Customers.csv_90ED1DC1CE3D4C6FA7EDD3D67A8A1B7F]' type='table' />
+            <relation name='Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8' table='[Extract].[Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8]' type='table' />
+            <relation name='Product.csv_9BC3B9D2C96747788003CCEC910BB349' table='[Extract].[Product.csv_9BC3B9D2C96747788003CCEC910BB349]' type='table' />
+            <relation name='market.csv_70B2251C01A94CB5B72A2E588573389E' table='[Extract].[market.csv_70B2251C01A94CB5B72A2E588573389E]' type='table' />
+          </relation>
+          <cols>
+            <map key='[currency]' value='[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61].[currency]' />
+            <map key='[custmer_name]' value='[Customers.csv_90ED1DC1CE3D4C6FA7EDD3D67A8A1B7F].[custmer_name]' />
+            <map key='[customer_code (Customers.csv)]' value='[Customers.csv_90ED1DC1CE3D4C6FA7EDD3D67A8A1B7F].[customer_code]' />
+            <map key='[customer_code]' value='[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61].[customer_code]' />
+            <map key='[customer_type]' value='[Customers.csv_90ED1DC1CE3D4C6FA7EDD3D67A8A1B7F].[customer_type]' />
+            <map key='[cy_date]' value='[Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8].[cy_date]' />
+            <map key='[date]' value='[Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8].[date]' />
+            <map key='[date_yy_mmm]' value='[Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8].[date_yy_mmm]' />
+            <map key='[market_code]' value='[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61].[market_code]' />
+            <map key='[markets_code]' value='[market.csv_70B2251C01A94CB5B72A2E588573389E].[markets_code]' />
+            <map key='[markets_name]' value='[market.csv_70B2251C01A94CB5B72A2E588573389E].[markets_name]' />
+            <map key='[month_name]' value='[Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8].[month_name]' />
+            <map key='[order_date]' value='[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61].[order_date]' />
+            <map key='[product_code (Product.csv)]' value='[Product.csv_9BC3B9D2C96747788003CCEC910BB349].[product_code]' />
+            <map key='[product_code]' value='[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61].[product_code]' />
+            <map key='[product_type]' value='[Product.csv_9BC3B9D2C96747788003CCEC910BB349].[product_type]' />
+            <map key='[sales_amount]' value='[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61].[sales_amount]' />
+            <map key='[sales_qty]' value='[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61].[sales_qty]' />
+            <map key='[year]' value='[Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8].[year]' />
+            <map key='[zone]' value='[market.csv_70B2251C01A94CB5B72A2E588573389E].[zone]' />
+          </cols>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>product_code</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[product_code]</local-name>
+              <parent-name>[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61]</parent-name>
+              <remote-alias>product_code</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Transactions.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>47</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>customer_code</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[customer_code]</local-name>
+              <parent-name>[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61]</parent-name>
+              <remote-alias>customer_code</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Transactions.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>37</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>market_code</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[market_code]</local-name>
+              <parent-name>[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61]</parent-name>
+              <remote-alias>market_code</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Transactions.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>11</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>order_date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[order_date]</local-name>
+              <parent-name>[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61]</parent-name>
+              <remote-alias>order_date</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Transactions.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>788</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>sales_qty</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[sales_qty]</local-name>
+              <parent-name>[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61]</parent-name>
+              <remote-alias>sales_qty</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Transactions.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>125</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>sales_amount</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[sales_amount]</local-name>
+              <parent-name>[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61]</parent-name>
+              <remote-alias>sales_amount</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Transactions.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>867</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>currency</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[currency]</local-name>
+              <parent-name>[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61]</parent-name>
+              <remote-alias>currency</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Transactions.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>customer_code</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[customer_code (Customers.csv)]</local-name>
+              <parent-name>[Customers.csv_90ED1DC1CE3D4C6FA7EDD3D67A8A1B7F]</parent-name>
+              <remote-alias>customer_code</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Customers.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>38</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>custmer_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[custmer_name]</local-name>
+              <parent-name>[Customers.csv_90ED1DC1CE3D4C6FA7EDD3D67A8A1B7F]</parent-name>
+              <remote-alias>custmer_name</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Customers.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>38</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>customer_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[customer_type]</local-name>
+              <parent-name>[Customers.csv_90ED1DC1CE3D4C6FA7EDD3D67A8A1B7F]</parent-name>
+              <remote-alias>customer_type</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Customers.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[date]</local-name>
+              <parent-name>[Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8]</parent-name>
+              <remote-alias>date</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Date.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>1126</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>cy_date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[cy_date]</local-name>
+              <parent-name>[Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8]</parent-name>
+              <remote-alias>cy_date</remote-alias>
+              <ordinal>11</ordinal>
+              <family>Date.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>37</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[year]</local-name>
+              <parent-name>[Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8]</parent-name>
+              <remote-alias>year</remote-alias>
+              <ordinal>12</ordinal>
+              <family>Date.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>month_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[month_name]</local-name>
+              <parent-name>[Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8]</parent-name>
+              <remote-alias>month_name</remote-alias>
+              <ordinal>13</ordinal>
+              <family>Date.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>date_yy_mmm</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[date_yy_mmm]</local-name>
+              <parent-name>[Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8]</parent-name>
+              <remote-alias>date_yy_mmm</remote-alias>
+              <ordinal>14</ordinal>
+              <family>Date.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>37</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>product_code</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[product_code (Product.csv)]</local-name>
+              <parent-name>[Product.csv_9BC3B9D2C96747788003CCEC910BB349]</parent-name>
+              <remote-alias>product_code</remote-alias>
+              <ordinal>15</ordinal>
+              <family>Product.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>279</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>product_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[product_type]</local-name>
+              <parent-name>[Product.csv_9BC3B9D2C96747788003CCEC910BB349]</parent-name>
+              <remote-alias>product_type</remote-alias>
+              <ordinal>16</ordinal>
+              <family>Product.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>markets_code</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[markets_code]</local-name>
+              <parent-name>[market.csv_70B2251C01A94CB5B72A2E588573389E]</parent-name>
+              <remote-alias>markets_code</remote-alias>
+              <ordinal>17</ordinal>
+              <family>market.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>17</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>markets_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[markets_name]</local-name>
+              <parent-name>[market.csv_70B2251C01A94CB5B72A2E588573389E]</parent-name>
+              <remote-alias>markets_name</remote-alias>
+              <ordinal>18</ordinal>
+              <family>market.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>16</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>zone</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[zone]</local-name>
+              <parent-name>[market.csv_70B2251C01A94CB5B72A2E588573389E]</parent-name>
+              <remote-alias>zone</remote-alias>
+              <ordinal>19</ordinal>
+              <family>market.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' rowDisplayCount='100' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <field-sort-info field-sort-order-type='custom-order'>
+        <field-sort-custom-order field='product_code' />
+        <field-sort-custom-order field='customer_code' />
+        <field-sort-custom-order field='market_code' />
+        <field-sort-custom-order field='order_date' />
+        <field-sort-custom-order field='sales_qty' />
+        <field-sort-custom-order field='sales_amount' />
+        <field-sort-custom-order field='Calculation_563794416238739457' />
+        <field-sort-custom-order field='currency' />
+      </field-sort-info>
+      <filter class='quantitative' column='[sales_amount]' filter-group='2' included-values='in-range'>
+        <min>1</min>
+      </filter>
+      <object-graph>
+        <objects>
+          <object caption='Customers.csv' id='Customers.csv_90ED1DC1CE3D4C6FA7EDD3D67A8A1B7F'>
+            <properties context=''>
+              <relation connection='textscan.1mhsgpp0ihjqpw15vhqsq0ix3wx5' name='Customers.csv' table='[Customers#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='customer_code' ordinal='0' />
+                  <column datatype='string' name='custmer_name' ordinal='1' />
+                  <column datatype='string' name='customer_type' ordinal='2' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Customers.csv_90ED1DC1CE3D4C6FA7EDD3D67A8A1B7F' table='[Extract].[Customers.csv_90ED1DC1CE3D4C6FA7EDD3D67A8A1B7F]' type='table' />
+            </properties>
+          </object>
+          <object caption='Date.csv' id='Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8'>
+            <properties context=''>
+              <relation connection='textscan.1mhsgpp0ihjqpw15vhqsq0ix3wx5' name='Date.csv' table='[Date#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='date' name='date' ordinal='0' />
+                  <column datatype='date' name='cy_date' ordinal='1' />
+                  <column datatype='integer' name='year' ordinal='2' />
+                  <column datatype='string' name='month_name' ordinal='3' />
+                  <column datatype='string' name='date_yy_mmm' ordinal='4' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8' table='[Extract].[Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8]' type='table' />
+            </properties>
+          </object>
+          <object caption='Product.csv' id='Product.csv_9BC3B9D2C96747788003CCEC910BB349'>
+            <properties context=''>
+              <relation connection='textscan.1mhsgpp0ihjqpw15vhqsq0ix3wx5' name='Product.csv' table='[Product#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='product_code' ordinal='0' />
+                  <column datatype='string' name='product_type' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Product.csv_9BC3B9D2C96747788003CCEC910BB349' table='[Extract].[Product.csv_9BC3B9D2C96747788003CCEC910BB349]' type='table' />
+            </properties>
+          </object>
+          <object caption='Transactions.csv' id='Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61'>
+            <properties context=''>
+              <relation connection='textscan.1mhsgpp0ihjqpw15vhqsq0ix3wx5' name='Transactions.csv' table='[Transactions#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='product_code' ordinal='0' />
+                  <column datatype='string' name='customer_code' ordinal='1' />
+                  <column datatype='string' name='market_code' ordinal='2' />
+                  <column datatype='date' name='order_date' ordinal='3' />
+                  <column datatype='integer' name='sales_qty' ordinal='4' />
+                  <column datatype='integer' name='sales_amount' ordinal='5' />
+                  <column datatype='string' name='currency' ordinal='6' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61' table='[Extract].[Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61]' type='table' />
+            </properties>
+          </object>
+          <object caption='market.csv' id='market.csv_70B2251C01A94CB5B72A2E588573389E'>
+            <properties context=''>
+              <relation connection='textscan.1mhsgpp0ihjqpw15vhqsq0ix3wx5' name='market.csv' table='[market#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='markets_code' ordinal='0' />
+                  <column datatype='string' name='markets_name' ordinal='1' />
+                  <column datatype='string' name='zone' ordinal='2' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='market.csv_70B2251C01A94CB5B72A2E588573389E' table='[Extract].[market.csv_70B2251C01A94CB5B72A2E588573389E]' type='table' />
+            </properties>
+          </object>
+        </objects>
+        <relationships>
+          <relationship>
+            <expression op='='>
+              <expression op='[customer_code]' />
+              <expression op='[customer_code (Customers.csv)]' />
+            </expression>
+            <first-end-point object-id='Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61' />
+            <second-end-point object-id='Customers.csv_90ED1DC1CE3D4C6FA7EDD3D67A8A1B7F' />
+          </relationship>
+          <relationship>
+            <expression op='='>
+              <expression op='[order_date]' />
+              <expression op='[date]' />
+            </expression>
+            <first-end-point object-id='Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61' />
+            <second-end-point object-id='Date.csv_0DAE7D7F0FA74920898172BC3A9CC0F8' />
+          </relationship>
+          <relationship>
+            <expression op='='>
+              <expression op='[product_code]' />
+              <expression op='[product_code (Product.csv)]' />
+            </expression>
+            <first-end-point object-id='Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61' />
+            <second-end-point object-id='Product.csv_9BC3B9D2C96747788003CCEC910BB349' />
+          </relationship>
+          <relationship>
+            <expression op='='>
+              <expression op='[market_code]' />
+              <expression op='[markets_code]' />
+            </expression>
+            <first-end-point object-id='Transactions.csv_CA8C6689F9BC4F68B11EA46F11937D61' />
+            <second-end-point object-id='market.csv_70B2251C01A94CB5B72A2E588573389E' />
+          </relationship>
+        </relationships>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <actions>
+    <action caption='Filter 2 (generated)' name='[Action2_C86294C987B349099D05637A2C5114BA]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='month' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filter 3 (generated)' name='[Action3_3C99948469C84A1E8BB2ED291BF15499]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Revenue by market' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filter 4 (generated)' name='[Action4_4A01A4CBC53F4C91A9FF7F873EB3136A]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Revenue by year' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filter 5 (generated)' name='[Action5_4C45C81466744F22AED4C91686C90106]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Top 5 products by revenue' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filter 6 (generated)' name='[Action6_E8E4DBEE5A1049B9B12A845F15EB6120]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Top 5 customers' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+    <action caption='Filter 7 (generated)' name='[Action7_A869634735D04BEC970F5A9B83CB254B]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard 1' type='sheet' worksheet='Sales by market' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard 1' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name=' Total Revenue'>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Salesinsightsproject/51036133?rev=' id='TotalRevenue' path='/workbooks/Salesinsightsproject' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Transactions.csv+ (Multiple Connections)' name='federated.16gxfvq1310yia18ruhqo08te08e' />
+          </datasources>
+          <datasource-dependencies datasource='federated.16gxfvq1310yia18ruhqo08te08e'>
+            <column caption='Total amount' datatype='integer' name='[Calculation_563794416238739457]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [currency]=&apos;USD&apos;THEN [sales_amount]*74 ELSE [sales_amount] END' />
+            </column>
+            <column caption='Currency' datatype='string' name='[currency]' role='dimension' type='nominal' />
+            <column caption='Cy Date' datatype='date' name='[cy_date]' role='dimension' type='ordinal' />
+            <column caption='Markets Name' datatype='string' name='[markets_name]' role='dimension' type='nominal' />
+            <column-instance column='[cy_date]' derivation='Month' name='[mn:cy_date:ok]' pivot='key' type='ordinal' />
+            <column caption='product code (Product.csv)' datatype='string' name='[product_code (Product.csv)]' role='dimension' type='nominal' />
+            <column caption='Sales Amount' datatype='integer' name='[sales_amount]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_563794416238739457]' derivation='Sum' name='[sum:Calculation_563794416238739457:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[cy_date]' derivation='Year' name='[yr:cy_date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (MONTH(Cy Date))]'>
+            <groupfilter function='level-members' level='[mn:cy_date:ok]' user:ui-action-filter='[Action2_C86294C987B349099D05637A2C5114BA]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (Markets Name)]'>
+            <groupfilter function='level-members' level='[markets_name]' user:ui-action-filter='[Action3_3C99948469C84A1E8BB2ED291BF15499]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date))]'>
+            <groupfilter function='member' level='[yr:cy_date:ok]' member='2018' user:ui-action-filter='[Action1_30BB1048E04249B795D7345CA36C69CF]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date),MONTH(Cy Date))]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action4_4A01A4CBC53F4C91A9FF7F873EB3136A]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[yr:cy_date:ok]' />
+              <groupfilter function='level-members' level='[mn:cy_date:ok]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (product code (Product.csv))]'>
+            <groupfilter function='level-members' level='[product_code (Product.csv)]' user:ui-action-filter='[Action5_4C45C81466744F22AED4C91686C90106]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (MONTH(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (product code (Product.csv))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date),MONTH(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (Markets Name)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' value='c#,##0,,.00M;(#,##0,,.00M)' />
+            <format attr='color' field='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' value='#e15759' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#8cd17d' fontsize='18'>Total revenue</run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontcolor='#8cd17d' fontsize='18'><![CDATA[<[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]>]]></run>
+                <run>Æ&#10;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{57564F7F-876A-4722-8E03-ABF9B6799DF8}' />
+    </worksheet>
+    <worksheet name='Revenue by market'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Revenue By Markets</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Salesinsightsproject/51036137?rev=' id='Revenuebymarket' path='/workbooks/Salesinsightsproject' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Transactions.csv+ (Multiple Connections)' name='federated.16gxfvq1310yia18ruhqo08te08e' />
+          </datasources>
+          <datasource-dependencies datasource='federated.16gxfvq1310yia18ruhqo08te08e'>
+            <column caption='Total amount' datatype='integer' name='[Calculation_563794416238739457]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [currency]=&apos;USD&apos;THEN [sales_amount]*74 ELSE [sales_amount] END' />
+            </column>
+            <column caption='Currency' datatype='string' name='[currency]' role='dimension' type='nominal' />
+            <column caption='Cy Date' datatype='date' name='[cy_date]' role='dimension' type='ordinal' />
+            <column caption='Markets Name' datatype='string' name='[markets_name]' role='dimension' type='nominal' />
+            <column-instance column='[cy_date]' derivation='Month' name='[mn:cy_date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[markets_name]' derivation='None' name='[none:markets_name:nk]' pivot='key' type='nominal' />
+            <column caption='product code (Product.csv)' datatype='string' name='[product_code (Product.csv)]' role='dimension' type='nominal' />
+            <column caption='Sales Amount' datatype='integer' name='[sales_amount]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_563794416238739457]' derivation='Sum' name='[sum:Calculation_563794416238739457:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[cy_date]' derivation='Year' name='[yr:cy_date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (MONTH(Cy Date))]'>
+            <groupfilter function='level-members' level='[mn:cy_date:ok]' user:ui-action-filter='[Action2_C86294C987B349099D05637A2C5114BA]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date))]'>
+            <groupfilter function='member' level='[yr:cy_date:ok]' member='2018' user:ui-action-filter='[Action1_30BB1048E04249B795D7345CA36C69CF]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date),MONTH(Cy Date))]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action4_4A01A4CBC53F4C91A9FF7F873EB3136A]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[yr:cy_date:ok]' />
+              <groupfilter function='level-members' level='[mn:cy_date:ok]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (product code (Product.csv))]'>
+            <groupfilter function='level-members' level='[product_code (Product.csv)]' user:ui-action-filter='[Action5_4C45C81466744F22AED4C91686C90106]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.16gxfvq1310yia18ruhqo08te08e].[none:markets_name:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (MONTH(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (product code (Product.csv))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date),MONTH(Cy Date))]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' value='c#,##0,,.000M;(#,##0,,.000M)' />
+            <format attr='height' field='[federated.16gxfvq1310yia18ruhqo08te08e].[none:markets_name:nk]' value='36' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#8cd17d' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.16gxfvq1310yia18ruhqo08te08e].[none:markets_name:nk]</rows>
+        <cols>[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]</cols>
+      </table>
+      <simple-id uuid='{2CD46794-0043-4DD6-B1F9-714E3307110B}' />
+    </worksheet>
+    <worksheet name='Revenue by year'>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Salesinsightsproject/51036141?rev=' id='Revenuebyyear' path='/workbooks/Salesinsightsproject' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Transactions.csv+ (Multiple Connections)' name='federated.16gxfvq1310yia18ruhqo08te08e' />
+          </datasources>
+          <datasource-dependencies datasource='federated.16gxfvq1310yia18ruhqo08te08e'>
+            <column caption='Total amount' datatype='integer' name='[Calculation_563794416238739457]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [currency]=&apos;USD&apos;THEN [sales_amount]*74 ELSE [sales_amount] END' />
+            </column>
+            <column caption='Currency' datatype='string' name='[currency]' role='dimension' type='nominal' />
+            <column caption='Cy Date' datatype='date' name='[cy_date]' role='dimension' type='ordinal' />
+            <column caption='Markets Name' datatype='string' name='[markets_name]' role='dimension' type='nominal' />
+            <column-instance column='[cy_date]' derivation='Month' name='[mn:cy_date:ok]' pivot='key' type='ordinal' />
+            <column caption='product code (Product.csv)' datatype='string' name='[product_code (Product.csv)]' role='dimension' type='nominal' />
+            <column caption='Sales Amount' datatype='integer' name='[sales_amount]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_563794416238739457]' derivation='Sum' name='[sum:Calculation_563794416238739457:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[cy_date]' derivation='Year' name='[yr:cy_date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (MONTH(Cy Date))]'>
+            <groupfilter function='level-members' level='[mn:cy_date:ok]' user:ui-action-filter='[Action2_C86294C987B349099D05637A2C5114BA]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (Markets Name)]'>
+            <groupfilter function='level-members' level='[markets_name]' user:ui-action-filter='[Action3_3C99948469C84A1E8BB2ED291BF15499]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date))]'>
+            <groupfilter function='member' level='[yr:cy_date:ok]' member='2018' user:ui-action-filter='[Action1_30BB1048E04249B795D7345CA36C69CF]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (product code (Product.csv))]'>
+            <groupfilter function='level-members' level='[product_code (Product.csv)]' user:ui-action-filter='[Action5_4C45C81466744F22AED4C91686C90106]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (MONTH(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (product code (Product.csv))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (Markets Name)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='height' field='[federated.16gxfvq1310yia18ruhqo08te08e].[mn:cy_date:ok]' value='46' />
+            <format attr='width' field='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' value='48' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.16gxfvq1310yia18ruhqo08te08e].[mn:cy_date:ok]' value='33' />
+            <format attr='text-format' field='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' value='c#,##0,,.00M;(#,##0,,.00M)' />
+            <format attr='cell-w' value='48' />
+            <format attr='cell-h' value='16' />
+            <format attr='cell' value='16' />
+            <format attr='cell-q' value='80' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='height' field='[federated.16gxfvq1310yia18ruhqo08te08e].[yr:cy_date:ok]' value='10' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.16gxfvq1310yia18ruhqo08te08e].[mn:cy_date:ok]' value='iLLL' />
+            <format attr='font-size' field='[federated.16gxfvq1310yia18ruhqo08te08e].[mn:cy_date:ok]' value='8' />
+            <format attr='text-align' field='[federated.16gxfvq1310yia18ruhqo08te08e].[mn:cy_date:ok]' value='center' />
+            <format attr='text-orientation' field='[federated.16gxfvq1310yia18ruhqo08te08e].[mn:cy_date:ok]' value='-90' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' palette='red_gold_10_0' type='interpolated' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='4' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' />
+              <text column='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minheight' value='396' />
+                <format attr='maxheight' value='396' />
+                <format attr='aspect' value='0' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]</rows>
+        <cols>([federated.16gxfvq1310yia18ruhqo08te08e].[yr:cy_date:ok] / [federated.16gxfvq1310yia18ruhqo08te08e].[mn:cy_date:ok])</cols>
+      </table>
+      <simple-id uuid='{CCD2E7E4-49C6-46BF-8437-DB2A061400A3}' />
+    </worksheet>
+    <worksheet name='Sales by market'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Sales Quantity By Markets</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Salesinsightsproject/51036138?rev=' id='Salesbymarket' path='/workbooks/Salesinsightsproject' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Transactions.csv+ (Multiple Connections)' name='federated.16gxfvq1310yia18ruhqo08te08e' />
+          </datasources>
+          <datasource-dependencies datasource='federated.16gxfvq1310yia18ruhqo08te08e'>
+            <column caption='Cy Date' datatype='date' name='[cy_date]' role='dimension' type='ordinal' />
+            <column caption='Markets Name' datatype='string' name='[markets_name]' role='dimension' type='nominal' />
+            <column-instance column='[cy_date]' derivation='Month' name='[mn:cy_date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[markets_name]' derivation='None' name='[none:markets_name:nk]' pivot='key' type='nominal' />
+            <column caption='product code (Product.csv)' datatype='string' name='[product_code (Product.csv)]' role='dimension' type='nominal' />
+            <column caption='Sales Qty' datatype='integer' name='[sales_qty]' role='measure' type='quantitative' />
+            <column-instance column='[sales_qty]' derivation='Sum' name='[sum:sales_qty:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[cy_date]' derivation='Year' name='[yr:cy_date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (MONTH(Cy Date))]'>
+            <groupfilter function='level-members' level='[mn:cy_date:ok]' user:ui-action-filter='[Action2_C86294C987B349099D05637A2C5114BA]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (Markets Name)]'>
+            <groupfilter function='level-members' level='[markets_name]' user:ui-action-filter='[Action3_3C99948469C84A1E8BB2ED291BF15499]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date))]'>
+            <groupfilter function='member' level='[yr:cy_date:ok]' member='2018' user:ui-action-filter='[Action1_30BB1048E04249B795D7345CA36C69CF]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date),MONTH(Cy Date))]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action4_4A01A4CBC53F4C91A9FF7F873EB3136A]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[yr:cy_date:ok]' />
+              <groupfilter function='level-members' level='[mn:cy_date:ok]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (product code (Product.csv))]'>
+            <groupfilter function='level-members' level='[product_code (Product.csv)]' user:ui-action-filter='[Action5_4C45C81466744F22AED4C91686C90106]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.16gxfvq1310yia18ruhqo08te08e].[none:markets_name:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:sales_qty:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (MONTH(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (product code (Product.csv))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date),MONTH(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (Markets Name)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:sales_qty:qk]' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='height' field='[federated.16gxfvq1310yia18ruhqo08te08e].[none:markets_name:nk]' value='38' />
+            <format attr='cell-w' value='90' />
+            <format attr='cell-h' value='30' />
+            <format attr='cell' value='30' />
+            <format attr='cell-q' value='150' />
+            <format attr='text-format' field='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:sales_qty:qk]' value='c#,##0,.00K' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.16gxfvq1310yia18ruhqo08te08e].[none:markets_name:nk]' value='64' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:sales_qty:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+                <format attr='vertical-align' value='center' />
+                <format attr='text-orientation' value='0' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#e15759' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.16gxfvq1310yia18ruhqo08te08e].[none:markets_name:nk]</rows>
+        <cols>[federated.16gxfvq1310yia18ruhqo08te08e].[sum:sales_qty:qk]</cols>
+      </table>
+      <simple-id uuid='{00D8C0FE-C0F5-42D3-BAE2-67B8244B3FF4}' />
+    </worksheet>
+    <worksheet name='Sales quantity'>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Salesinsightsproject/51036134?rev=' id='Salesquantity' path='/workbooks/Salesinsightsproject' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Transactions.csv+ (Multiple Connections)' name='federated.16gxfvq1310yia18ruhqo08te08e' />
+          </datasources>
+          <datasource-dependencies datasource='federated.16gxfvq1310yia18ruhqo08te08e'>
+            <column caption='Cy Date' datatype='date' name='[cy_date]' role='dimension' type='ordinal' />
+            <column caption='Markets Name' datatype='string' name='[markets_name]' role='dimension' type='nominal' />
+            <column-instance column='[cy_date]' derivation='Month' name='[mn:cy_date:ok]' pivot='key' type='ordinal' />
+            <column caption='product code (Product.csv)' datatype='string' name='[product_code (Product.csv)]' role='dimension' type='nominal' />
+            <column caption='Sales Qty' datatype='integer' name='[sales_qty]' role='measure' type='quantitative' />
+            <column-instance column='[sales_qty]' derivation='Sum' name='[sum:sales_qty:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[cy_date]' derivation='Year' name='[yr:cy_date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (MONTH(Cy Date))]'>
+            <groupfilter function='level-members' level='[mn:cy_date:ok]' user:ui-action-filter='[Action2_C86294C987B349099D05637A2C5114BA]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (Markets Name)]'>
+            <groupfilter function='level-members' level='[markets_name]' user:ui-action-filter='[Action3_3C99948469C84A1E8BB2ED291BF15499]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date))]'>
+            <groupfilter function='member' level='[yr:cy_date:ok]' member='2018' user:ui-action-filter='[Action1_30BB1048E04249B795D7345CA36C69CF]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date),MONTH(Cy Date))]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action4_4A01A4CBC53F4C91A9FF7F873EB3136A]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[yr:cy_date:ok]' />
+              <groupfilter function='level-members' level='[mn:cy_date:ok]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (product code (Product.csv))]'>
+            <groupfilter function='level-members' level='[product_code (Product.csv)]' user:ui-action-filter='[Action5_4C45C81466744F22AED4C91686C90106]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (MONTH(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (product code (Product.csv))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date),MONTH(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (Markets Name)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:sales_qty:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#e15759' fontsize='18'>Sales quantity</run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontcolor='#e15759' fontsize='18'><![CDATA[<[federated.16gxfvq1310yia18ruhqo08te08e].[sum:sales_qty:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{79A786B0-2D7C-49A7-9F11-2192745B3994}' />
+    </worksheet>
+    <worksheet name='Top 5 customers'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Top 5 customers by revenue&#10;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Salesinsightsproject/51036139?rev=' id='Top5customers' path='/workbooks/Salesinsightsproject' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Transactions.csv+ (Multiple Connections)' name='federated.16gxfvq1310yia18ruhqo08te08e' />
+          </datasources>
+          <datasource-dependencies datasource='federated.16gxfvq1310yia18ruhqo08te08e'>
+            <column caption='Total amount' datatype='integer' name='[Calculation_563794416238739457]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [currency]=&apos;USD&apos;THEN [sales_amount]*74 ELSE [sales_amount] END' />
+            </column>
+            <column caption='Currency' datatype='string' name='[currency]' role='dimension' type='nominal' />
+            <column caption='Custmer Name' datatype='string' name='[custmer_name]' role='dimension' type='nominal' />
+            <column caption='Cy Date' datatype='date' name='[cy_date]' role='dimension' type='ordinal' />
+            <column caption='Markets Name' datatype='string' name='[markets_name]' role='dimension' type='nominal' />
+            <column-instance column='[cy_date]' derivation='Month' name='[mn:cy_date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[custmer_name]' derivation='None' name='[none:custmer_name:nk]' pivot='key' type='nominal' />
+            <column caption='product code (Product.csv)' datatype='string' name='[product_code (Product.csv)]' role='dimension' type='nominal' />
+            <column caption='Sales Amount' datatype='integer' name='[sales_amount]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_563794416238739457]' derivation='Sum' name='[sum:Calculation_563794416238739457:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[cy_date]' derivation='Year' name='[yr:cy_date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (MONTH(Cy Date))]'>
+            <groupfilter function='level-members' level='[mn:cy_date:ok]' user:ui-action-filter='[Action2_C86294C987B349099D05637A2C5114BA]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (Markets Name)]'>
+            <groupfilter function='level-members' level='[markets_name]' user:ui-action-filter='[Action3_3C99948469C84A1E8BB2ED291BF15499]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date))]'>
+            <groupfilter function='member' level='[yr:cy_date:ok]' member='2018' user:ui-action-filter='[Action1_30BB1048E04249B795D7345CA36C69CF]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date),MONTH(Cy Date))]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action4_4A01A4CBC53F4C91A9FF7F873EB3136A]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[yr:cy_date:ok]' />
+              <groupfilter function='level-members' level='[mn:cy_date:ok]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (product code (Product.csv))]'>
+            <groupfilter function='level-members' level='[product_code (Product.csv)]' user:ui-action-filter='[Action5_4C45C81466744F22AED4C91686C90106]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[none:custmer_name:nk]'>
+            <groupfilter count='5' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='SUM([Calculation_563794416238739457])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:custmer_name:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.16gxfvq1310yia18ruhqo08te08e].[none:custmer_name:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[none:custmer_name:nk]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (MONTH(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (product code (Product.csv))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date),MONTH(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (Markets Name)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='color' field='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' value='#ffffff' />
+            <format attr='cell-w' value='78' />
+            <format attr='cell-h' value='26' />
+            <format attr='cell' value='26' />
+            <format attr='cell-q' value='130' />
+            <format attr='text-format' field='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' value='c#,##0,,.00M;(#,##0,,.00M)' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.16gxfvq1310yia18ruhqo08te08e].[none:custmer_name:nk]' value='108' />
+            <format attr='height-header' value='28' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='vertical-align' value='center' />
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-color' value='#edc948' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.16gxfvq1310yia18ruhqo08te08e].[none:custmer_name:nk]</rows>
+        <cols>[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]</cols>
+      </table>
+      <simple-id uuid='{2EB72A8A-3BE1-4E78-933C-A098163DFA43}' />
+    </worksheet>
+    <worksheet name='Top 5 products by revenue'>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Salesinsightsproject/51036140?rev=' id='Top5productsbyrevenue' path='/workbooks/Salesinsightsproject' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Transactions.csv+ (Multiple Connections)' name='federated.16gxfvq1310yia18ruhqo08te08e' />
+          </datasources>
+          <datasource-dependencies datasource='federated.16gxfvq1310yia18ruhqo08te08e'>
+            <column caption='Total amount' datatype='integer' name='[Calculation_563794416238739457]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [currency]=&apos;USD&apos;THEN [sales_amount]*74 ELSE [sales_amount] END' />
+            </column>
+            <column caption='Currency' datatype='string' name='[currency]' role='dimension' type='nominal' />
+            <column caption='Cy Date' datatype='date' name='[cy_date]' role='dimension' type='ordinal' />
+            <column caption='Markets Name' datatype='string' name='[markets_name]' role='dimension' type='nominal' />
+            <column-instance column='[cy_date]' derivation='Month' name='[mn:cy_date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[product_code (Product.csv)]' derivation='None' name='[none:product_code (Product.csv):nk]' pivot='key' type='nominal' />
+            <column caption='product code (Product.csv)' datatype='string' name='[product_code (Product.csv)]' role='dimension' type='nominal' />
+            <column caption='Sales Amount' datatype='integer' name='[sales_amount]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_563794416238739457]' derivation='Sum' name='[sum:Calculation_563794416238739457:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[cy_date]' derivation='Year' name='[yr:cy_date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (MONTH(Cy Date))]'>
+            <groupfilter function='level-members' level='[mn:cy_date:ok]' user:ui-action-filter='[Action2_C86294C987B349099D05637A2C5114BA]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (Markets Name)]'>
+            <groupfilter function='level-members' level='[markets_name]' user:ui-action-filter='[Action3_3C99948469C84A1E8BB2ED291BF15499]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date))]'>
+            <groupfilter function='member' level='[yr:cy_date:ok]' member='2018' user:ui-action-filter='[Action1_30BB1048E04249B795D7345CA36C69CF]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date),MONTH(Cy Date))]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action4_4A01A4CBC53F4C91A9FF7F873EB3136A]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[yr:cy_date:ok]' />
+              <groupfilter function='level-members' level='[mn:cy_date:ok]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[none:product_code (Product.csv):nk]'>
+            <groupfilter count='5' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='SUM([Calculation_563794416238739457])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:product_code (Product.csv):nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.16gxfvq1310yia18ruhqo08te08e].[none:product_code (Product.csv):nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[none:product_code (Product.csv):nk]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (MONTH(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date),MONTH(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (Markets Name)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='color' field='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' value='#ffffff' />
+            <format attr='vertical-align' field='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' value='center' />
+            <format attr='text-align' field='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' value='center' />
+            <format attr='text-format' field='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' value='c#,##0,,.00M;(#,##0,,.00M)' />
+            <format attr='height' field='[federated.16gxfvq1310yia18ruhqo08te08e].[none:product_code (Product.csv):nk]' value='29' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.16gxfvq1310yia18ruhqo08te08e].[none:product_code (Product.csv):nk]' value='64' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run>&lt;</run>
+                <run>[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]</run>
+                <run>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#76b7b2' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.16gxfvq1310yia18ruhqo08te08e].[none:product_code (Product.csv):nk]</rows>
+        <cols>[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]</cols>
+      </table>
+      <simple-id uuid='{83F2D7DF-3F75-4451-B113-926BFB80107F}' />
+    </worksheet>
+    <worksheet name='Year'>
+      <layout-options>
+        <title>
+          <formatted-text />
+        </title>
+      </layout-options>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Salesinsightsproject/51036135?rev=' id='Year' path='/workbooks/Salesinsightsproject' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Transactions.csv+ (Multiple Connections)' name='federated.16gxfvq1310yia18ruhqo08te08e' />
+          </datasources>
+          <datasource-dependencies datasource='federated.16gxfvq1310yia18ruhqo08te08e'>
+            <column caption='Cy Date' datatype='date' name='[cy_date]' role='dimension' type='ordinal' />
+            <column caption='Markets Name' datatype='string' name='[markets_name]' role='dimension' type='nominal' />
+            <column-instance column='[cy_date]' derivation='Month' name='[mn:cy_date:ok]' pivot='key' type='ordinal' />
+            <column caption='product code (Product.csv)' datatype='string' name='[product_code (Product.csv)]' role='dimension' type='nominal' />
+            <column-instance column='[cy_date]' derivation='Year' name='[yr:cy_date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (MONTH(Cy Date))]'>
+            <groupfilter function='level-members' level='[mn:cy_date:ok]' user:ui-action-filter='[Action2_C86294C987B349099D05637A2C5114BA]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (Markets Name)]'>
+            <groupfilter function='level-members' level='[markets_name]' user:ui-action-filter='[Action3_3C99948469C84A1E8BB2ED291BF15499]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date),MONTH(Cy Date))]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action4_4A01A4CBC53F4C91A9FF7F873EB3136A]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[yr:cy_date:ok]' />
+              <groupfilter function='level-members' level='[mn:cy_date:ok]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (product code (Product.csv))]'>
+            <groupfilter function='level-members' level='[product_code (Product.csv)]' user:ui-action-filter='[Action5_4C45C81466744F22AED4C91686C90106]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (MONTH(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (product code (Product.csv))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date),MONTH(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (Markets Name)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='height' value='5' />
+            <format attr='color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='height' field='[federated.16gxfvq1310yia18ruhqo08te08e].[yr:cy_date:ok]' value='25' />
+            <format attr='background-color' field='[federated.16gxfvq1310yia18ruhqo08te08e].[yr:cy_date:ok]' value='#e9f3f2' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' scope='rows' value='#b6992d' />
+            <format attr='color' scope='cols' value='#59a14f' />
+            <format attr='color' field='[federated.16gxfvq1310yia18ruhqo08te08e].[yr:cy_date:ok]' value='#4e79a7' />
+            <format attr='font-size' field='[federated.16gxfvq1310yia18ruhqo08te08e].[yr:cy_date:ok]' value='11' />
+            <format attr='font-weight' field='[federated.16gxfvq1310yia18ruhqo08te08e].[yr:cy_date:ok]' value='bold' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+          <style-rule element='tooltip'>
+            <format attr='color' value='#59a14f' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols>[federated.16gxfvq1310yia18ruhqo08te08e].[yr:cy_date:ok]</cols>
+      </table>
+      <simple-id uuid='{666712D5-F923-4697-9454-20D56B3B8BA9}' />
+    </worksheet>
+    <worksheet name='month'>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Salesinsightsproject/51036136?rev=' id='month' path='/workbooks/Salesinsightsproject' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Transactions.csv+ (Multiple Connections)' name='federated.16gxfvq1310yia18ruhqo08te08e' />
+          </datasources>
+          <datasource-dependencies datasource='federated.16gxfvq1310yia18ruhqo08te08e'>
+            <column caption='Cy Date' datatype='date' name='[cy_date]' role='dimension' type='ordinal' />
+            <column caption='Markets Name' datatype='string' name='[markets_name]' role='dimension' type='nominal' />
+            <column-instance column='[cy_date]' derivation='Month' name='[mn:cy_date:ok]' pivot='key' type='ordinal' />
+            <column caption='product code (Product.csv)' datatype='string' name='[product_code (Product.csv)]' role='dimension' type='nominal' />
+            <column-instance column='[cy_date]' derivation='Year' name='[yr:cy_date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (Markets Name)]'>
+            <groupfilter function='level-members' level='[markets_name]' user:ui-action-filter='[Action3_3C99948469C84A1E8BB2ED291BF15499]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date))]'>
+            <groupfilter function='member' level='[yr:cy_date:ok]' member='2018' user:ui-action-filter='[Action1_30BB1048E04249B795D7345CA36C69CF]' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date),MONTH(Cy Date))]'>
+            <groupfilter function='crossjoin' user:ui-action-filter='[Action4_4A01A4CBC53F4C91A9FF7F873EB3136A]' user:ui-enumeration='all' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[yr:cy_date:ok]' />
+              <groupfilter function='level-members' level='[mn:cy_date:ok]' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.16gxfvq1310yia18ruhqo08te08e].[Action (product code (Product.csv))]'>
+            <groupfilter function='level-members' level='[product_code (Product.csv)]' user:ui-action-filter='[Action5_4C45C81466744F22AED4C91686C90106]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (product code (Product.csv))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (YEAR(Cy Date),MONTH(Cy Date))]</column>
+            <column>[federated.16gxfvq1310yia18ruhqo08te08e].[Action (Markets Name)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='height' value='5' />
+            <format attr='color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='background-color' field='[federated.16gxfvq1310yia18ruhqo08te08e].[mn:cy_date:ok]' value='#e9f3f2' />
+            <format attr='height' field='[federated.16gxfvq1310yia18ruhqo08te08e].[mn:cy_date:ok]' value='20' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.16gxfvq1310yia18ruhqo08te08e].[mn:cy_date:ok]' value='iLLL' />
+            <format attr='color' scope='rows' value='#ffffff' />
+            <format attr='color' field='[federated.16gxfvq1310yia18ruhqo08te08e].[mn:cy_date:ok]' value='#4e79a7' />
+            <format attr='font-weight' field='[federated.16gxfvq1310yia18ruhqo08te08e].[mn:cy_date:ok]' value='bold' />
+            <format attr='font-size' field='[federated.16gxfvq1310yia18ruhqo08te08e].[mn:cy_date:ok]' value='9' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols>[federated.16gxfvq1310yia18ruhqo08te08e].[mn:cy_date:ok]</cols>
+      </table>
+      <simple-id uuid='{460D613E-24CA-4EB4-98C9-43EE5BB1D9D0}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Salesinsightsproject/51036142?rev=' id='Dashboard1' path='/workbooks/Salesinsightsproject' revision='' />
+      <style />
+      <size sizing-mode='automatic' />
+      <zones>
+        <zone h='7939' id='4' name='month' show-title='false' w='63377' x='952' y='5912' />
+        <zone h='12669' id='5' name=' Total Revenue' w='17143' x='65541' y='845' />
+        <zone h='13176' id='6' name='Sales quantity' show-title='false' w='16623' x='82944' y='676' />
+        <zone h='78716' id='7' name='Revenue by market' w='17229' x='260' y='13514' />
+        <zone h='82095' id='8' name='Sales by market' w='17229' x='18095' y='12838' />
+        <zone h='36149' id='10' name='Top 5 products by revenue' w='26234' x='71602' y='62500' />
+        <zone h='45608' id='11' name='Revenue by year' show-title='false' w='61039' x='38182' y='14020' />
+        <zone h='34966' id='13' name='Top 5 customers' w='29091' x='39740' y='63345' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1850' minheight='1850' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='21' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98142' id='20' param='vert' type-v2='layout-flow' w='99034' x='483' y='929'>
+                <zone fixed-size='106' h='13176' id='6' is-fixed='true' name='Sales quantity' show-title='false' w='16623' x='82944' y='676'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='101' h='12669' id='5' is-fixed='true' name=' Total Revenue' show-title='false' w='17143' x='65541' y='845'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='64' h='7939' id='4' is-fixed='true' name='month' show-title='false' w='63377' x='952' y='5912'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='82095' id='8' is-fixed='true' name='Sales by market' w='17229' x='18095' y='12838'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='78716' id='7' is-fixed='true' name='Revenue by market' w='17229' x='260' y='13514'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='45608' id='11' is-fixed='true' name='Revenue by year' show-title='false' w='61039' x='38182' y='14020'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='36149' id='10' is-fixed='true' name='Top 5 products by revenue' w='26234' x='71602' y='62500'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='279' h='34966' id='13' is-fixed='true' name='Top 5 customers' w='29091' x='39740' y='63345'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{F9194E32-6644-4E12-BC55-80AC053CD7E6}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name=' Total Revenue'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{69DA5665-D976-496B-980A-7A47285AE6B7}' />
+    </window>
+    <window class='worksheet' name='Sales quantity'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{AD0A1431-60E3-46DC-82BE-29E25963E890}' />
+    </window>
+    <window class='worksheet' name='Year'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{839E514C-A029-4240-BABF-13C4D3848284}' />
+    </window>
+    <window class='worksheet' name='month'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{913BE945-DFB4-4209-A79D-6F0D12ABE92C}' />
+    </window>
+    <window class='worksheet' name='Revenue by market'>
+      <cards>
+        <edge name='left'>
+          <strip size='124'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{0FDB08E2-CA50-4AB8-86FD-DBB155DDBF4C}' />
+    </window>
+    <window class='worksheet' name='Sales by market'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{819AABB5-DEDB-4F21-8678-D9B97D8943AF}' />
+    </window>
+    <window class='worksheet' name='Top 5 customers'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{1D3A7353-7EC9-43AD-993D-4C9E1B7CC04C}' />
+    </window>
+    <window class='worksheet' name='Top 5 products by revenue'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{3E98C0B8-085B-498B-A4F0-52C8343E7E5F}' />
+    </window>
+    <window class='worksheet' name='Revenue by year'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='4' param='[federated.16gxfvq1310yia18ruhqo08te08e].[sum:Calculation_563794416238739457:qk]' show-title='false' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <floating-toolbar-visibility value='1' />
+      </viewpoint>
+      <simple-id uuid='{2A94D04E-4FBB-4934-8420-F5EF5DA02066}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name=' Total Revenue' />
+        <viewpoint name='Revenue by market'>
+          <floating-toolbar-visibility value='2' />
+        </viewpoint>
+        <viewpoint name='Revenue by year'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sales by market' />
+        <viewpoint name='Sales quantity' />
+        <viewpoint name='Top 5 customers' />
+        <viewpoint name='Top 5 products by revenue' />
+        <viewpoint name='month' />
+      </viewpoints>
+      <active id='5' />
+      <simple-id uuid='{58E41EED-2126-4BC0-A8F4-03A6E5B12189}' />
+    </window>
+  </windows>
+</workbook>

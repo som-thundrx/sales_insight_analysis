@@ -28,10 +28,10 @@ FROM transactions as t
 JOIN date AS d 
 ON t.order_date=d.date
 WHERE d.year=2020;
--- If we compare 2019 revenue with 2020 revenue sales are declining 
+-- If we compare 2019 revenue with 2020 revenue sales values are declining 
 
 
- -- Total mumbai revenue in 2018 
+ -- Total mumbai revenue in 2018
 SELECT SUM(sales_amount )
 FROM transactions AS t
 JOIN date AS d 
