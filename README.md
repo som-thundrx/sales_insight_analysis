@@ -2,8 +2,6 @@
 *Tableau Dashboard with dynamic filters
 (https://public.tableau.com/app/profile/som.nath4573/viz/Salesinsightsproject_17598493216550/Dashboard1?publish=yes)
 
-*SQL queries for data cleaning
-
 ---
 
 # 📊 Sales Insights Project
@@ -57,7 +55,4 @@ The project uses SQL queries to extract, aggregate, and analyze data from the `s
 ## 💡 Conclusion
 
 This project demonstrates how SQL-based analysis and Tableau visualization can combine to uncover valuable business insights from raw sales data. It can be further expanded to include forecasting, regional segmentation, and performance KPIs.
-
----
-Would you like me to make it more **data analyst–portfolio–friendly** (e.g., emphasizing skills, dataset, and real-world impact) or keep it **technical/documentation-focused**?
 
